@@ -1,2 +1,2 @@
 # stockage-sauvegarde
-Supports de cours sur la sauvegarde et le stockage
+Supports de cours sur les notions de bases autour du stockage et de la sauvegarde IT
